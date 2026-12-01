@@ -5,5 +5,6 @@
 //}
 
 // Ya tenemos los objetos personas en el array personas 
+
 personas = [new persona("Sebas", "Núñez Alcantud", "21", "77636092y", "02400" )];
 console.log(personas[1].edad+"-->"+personas[1].esMayorDeEdad());

@@ -8,11 +8,11 @@ class Persona {
         this.cp = cp;
     }
 
-    esMayor() {
+    esMayorDeEdad() {
         return this.edad >= 18;
     }
 
-    esMenor() {
+    esMenorDeEdad() {
         return this.edad < 18;
     }
 }

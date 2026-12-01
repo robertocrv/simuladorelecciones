@@ -10009,6 +10009,10 @@ const p9997 = new Persona("Dania", "Cano Navarro", 91, "03340412F", "02005");
 const p9998 = new Persona("Lisandro", "Cortés Candela", 71, "56867805Y", "02002");
 const p9999 = new Persona("Abel", "Padilla Molina", 24, "76459577X", "02350");
 const p10000 = new Persona("Honorio", "Zúñiga Clemente", 19, "88537585M", "02003");
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> c89ba35cb1da9848bee45b4ce945cee297a3cf99
 const p10001 = new Persona("Segundo", "Vega Cabello", 91, "51714182Q", "02004");
 const p10002 = new Persona("Dolores", "Solís Leal", 80, "95785988G", "02005");
 const p10003 = new Persona("Emiliano", "Mejía Acosta", 18, "27805457K", "02400");
@@ -394754,3 +394758,8 @@ const p394742 = new Persona("Cayetano", "Cardona Yáñez", 29, "82612955Z", "024
 const p394743 = new Persona("Estrella", "Correa Bustos", 45, "71863597M", "02630");
 const p394744 = new Persona("Joel", "Elizalde Cáceres", 34, "51702476V", "02430");
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> eee2c799b216411e1db811bd82d76c168399f6b0
+>>>>>>> c89ba35cb1da9848bee45b4ce945cee297a3cf99

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 class Persona{
 
     constructor(nombre, apellidos, edad, dni, cp){
@@ -24,3 +25,12 @@ class Persona{
         };
     };
 }
+=======
+const personas = [];
+
+for (let i = 1; i <= 394744; i++) {
+    personas.push(eval("p" + i));
+}
+
+console.log(personas[100].esMayor());
+>>>>>>> c89ba35cb1da9848bee45b4ce945cee297a3cf99

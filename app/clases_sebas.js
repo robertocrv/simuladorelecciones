@@ -1,4 +1,4 @@
-class persona {
+class Persona {
     
     constructor(nombre, apellidos, edad, dni, cp){
         this.nombre = nombre;
@@ -16,7 +16,7 @@ class persona {
             return false;
         }
     }
-    esMayorDeEdad(){
+    esMenordeEdad(){
 
             return this.edad < 18;
             

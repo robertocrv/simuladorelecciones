@@ -12,7 +12,7 @@ for (let i = 1; i <= 10000; i++) {
 // personas.push(pers1);
 
 console.log(personas);
-console.log(personas[0].edad + " --> "+ personas[0].esMayor());
+console.log(personas[1].edad + " --> "+ personas[1].esMayor());
 
 
 

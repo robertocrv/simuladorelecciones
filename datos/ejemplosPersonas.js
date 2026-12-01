@@ -1,14 +1,3 @@
-// Población de la provincia de Albacete: 394744 personas (p1 ... p394744)
-class Persona {
-    constructor(nombre, apellidos, edad, dni, codigoPostal) {
-        this.nombre = nombre;
-        this.apellidos = apellidos;
-        this.edad = edad;
-        this.dni = dni;
-        this.codigoPostal = codigoPostal;
-    }
-}
-
 const p1 = new Persona("Candela", "Villalba Calvo", 43, "15368115K", "02002");
 const p2 = new Persona("Margarita", "Rivera Guzmán", 75, "87272846J", "02006");
 const p3 = new Persona("Vera", "Giménez Lamas", 53, "39704509T", "02003");
@@ -10009,6 +9998,7 @@ const p9997 = new Persona("Dania", "Cano Navarro", 91, "03340412F", "02005");
 const p9998 = new Persona("Lisandro", "Cortés Candela", 71, "56867805Y", "02002");
 const p9999 = new Persona("Abel", "Padilla Molina", 24, "76459577X", "02350");
 const p10000 = new Persona("Honorio", "Zúñiga Clemente", 19, "88537585M", "02003");
+<<<<<<< HEAD
 const p10001 = new Persona("Segundo", "Vega Cabello", 91, "51714182Q", "02004");
 const p10002 = new Persona("Dolores", "Solís Leal", 80, "95785988G", "02005");
 const p10003 = new Persona("Emiliano", "Mejía Acosta", 18, "27805457K", "02400");
@@ -394754,3 +394744,5 @@ const p394742 = new Persona("Cayetano", "Cardona Yáñez", 29, "82612955Z", "024
 const p394743 = new Persona("Estrella", "Correa Bustos", 45, "71863597M", "02630");
 const p394744 = new Persona("Joel", "Elizalde Cáceres", 34, "51702476V", "02430");
 
+=======
+>>>>>>> eee2c799b216411e1db811bd82d76c168399f6b0

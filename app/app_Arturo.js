@@ -5,3 +5,5 @@ for (let i = 1; i <= 394744; i++) {
 }
 
 console.log(personas[100].esMayor());
+
+//comentario para ramaArturo

@@ -1,14 +1,6 @@
 /* Programa de Arturo */
  
 // circunscripcion, ID, Nombre del partido, canidato (recibido por Tania)
-class Partido {
-    constructor(circunscripcion, id, nombre, candidato = null) {
-        this.circunscripcion = circunscripcion;
-        this.id = id;
-        this.nombre = nombre;
-        this.candidato = candidato;
-    }
-}
 
 const partidos = [
     new Partido("Albacete", 1, "Partido Socialista Obrero Español"),

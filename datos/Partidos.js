@@ -1,4 +1,4 @@
-// Array de datos literales [ciudad, id, nombre partido]
+// Array de datos literales: [ciudad, id, nombre partido]
 const partidos = [
     ["Albacete", 1, "Partido Socialista Obrero Español"],
     ["Albacete", 2, "Frente Obrero"],

@@ -1,4 +1,4 @@
-// Array de datos literales [siglas, nombre partido]
+// Array de datos literales: [siglas, nombre partido]
 const organizaciones = [
   ["PP", "Partido Popular"],
   ["PSOE", "Partido Socialista Obrero Español"],

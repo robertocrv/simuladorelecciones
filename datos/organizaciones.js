@@ -1,11 +1,3 @@
-// Definición básica de la clase para que no me de error 
-class organizacion {
-    constructor(siglas, nombre) {
-        this.siglas = siglas;
-        this.nombre = nombre;
-    }
-}
-
 // Listado de principales partidos y coaliciones en España (según datos de la JEC / Congreso)
 
 // --- Más representados 

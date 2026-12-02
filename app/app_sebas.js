@@ -1,9 +1,9 @@
 // Instancia de la clase Persona 
 
-const personas = []; 
+/* const objetoPersona = []; 
 
-for (let i = 1; i <= 9999; i++) {
-    personas.push(eval("p" + i));
+for (let i = 0; i <= personas.length; i++) {
+    objetoPersona.push(new Persona(personas[i][0], personas[i][1], personas[i][2], personas[i][3], personas[i][4]));
 }
 
 // Instancia de la clase Organización
@@ -37,13 +37,11 @@ class Circunscripcion {
     this.mesas = mesas;
   }
 }
+// Clase Partido
 
 // YA TENEMOS LOS OBJETOS PERSONAS EN EL ARRAY personas.
 
 // const pers1 = new Persona("Sebas","Nuñez","21","77636092Y","02400");
-
-console.log(personas);
-console.log(personas[0].edad + " --> "+ personas[0].esMayorDeEdad());
-
+*/
 
 

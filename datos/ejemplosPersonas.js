@@ -1,5 +1,5 @@
 const personas = [
-    ["Candela", "Villalba Calvo", "31/01/1983", "15368115K", "02002"],
+    ["Candela", "Villalba Calvo", "31/01/2010", "15368115K", "02002"],
     ["Margarita", "Rivera Guzmán", "14/05/1951", "87272846J", "02006"],
     ["Vera", "Giménez Lamas", "16/08/1973", "39704509T", "02003"],
     ["Arturo", "Collado Naranjo", "20/08/1952", "65941338Q", "02640"],

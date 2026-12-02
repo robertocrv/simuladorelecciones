@@ -1,4 +1,4 @@
-[
+const organizaciones=[
   ["PP", "Partido Popular"],
   ["PSOE", "Partido Socialista Obrero Español"],
   ["VOX", "Vox"],
@@ -41,4 +41,5 @@
   ["ANDALUCÍA POR SÍ", "Andalucía Por Sí"],
   ["FORO", "Foro Asturias"],
   ["EV", "Existe - Coalición Existe"],
+  ["FA", "Frente Amplio"],
 ];

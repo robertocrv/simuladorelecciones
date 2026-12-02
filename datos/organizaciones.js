@@ -1,13 +1,3 @@
-// Definición básica de la clase para que no me de error 
-class organizacion {
-    constructor(siglas, nombre) {
-        this.siglas = siglas;
-        this.nombre = nombre;
-    }
-}
-
-// Listado de principales partidos y coaliciones en España (según datos de la JEC / Congreso)
-
 // --- Más representados 
 let PP = new organizacion("PP", "Partido Popular");
 let PSOE = new organizacion("PSOE", "Partido Socialista Obrero Español");
@@ -53,19 +43,5 @@ let FORO = new organizacion("FORO", "Foro Asturias");
 let EV = new organizacion("EV", "Existe - Coalición Existe");
 
 // Array actualizado con los nuevos nombres de variable
-const listaPartidos = [
-    PP, PSOE, VOX, SUMAR, PODEMOS,
-    IU, PACMA, CS, SALF, FO,
-    RECORTES_CERO, PCTE, PUMJ, FE_DE_LAS_JONS, ESCANOS_EN_BLANCO,
-    ERC, JUNTS, EH_BILDU, EAJ_PNV, BNG,
-    CCa, UPN, COMPROMIS, MAS_MADRID, COMUNS,
-    CUP, TERUEL_EXISTE, SORIA_YA, PRC, NC_BC,
-    PAR, CHA, MES, GBai, UPL,
-    XAV, ADELANTE_ANDALUCIA, ANDALUCIA_POR_SI, FORO, EV
-];
-// Objeto map con la clave sigla valor objeto organizacion
-const mapaOrganizaciones = new Map();
 
-listaPartidos.forEach(partido => {
-    mapaOrganizaciones.set(partido.siglas, partido);
-});
+// Objeto map con la clave sigla valor objeto organizacion

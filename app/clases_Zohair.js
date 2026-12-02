@@ -24,3 +24,31 @@ class Persona{
         };
     };
 }
+
+class organizacion {
+    constructor(siglas, nombre) {
+        this.siglas = siglas;
+        this.nombre = nombre;
+    }
+}
+
+class Partido {
+    constructor(circunscripcion, id, nombre, candidato = null) {
+        this.circunscripcion = circunscripcion;
+        this.id = id;
+        this.nombre = nombre;
+        this.candidato = candidato;
+    }
+}
+
+class Circunscripcion {
+  constructor(codigo, nombre, personasAElegir, mesas = []) {
+    if (!Array.isArray(mesas)) {
+      throw new TypeError("El parámetro 'mesas' debe ser un array de instancias de Mesa.");
+    }
+    this.codigo = codigo;
+    this.nombre = nombre;
+    this.personasAElegir = personasAElegir;
+    this.mesas = mesas;
+  }
+}

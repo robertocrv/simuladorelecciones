@@ -45,3 +45,11 @@ class organizacion {
     }
 }
 
+class Partido {
+    constructor(circunscripcion, id, nombre, candidato = null) {
+        this.circunscripcion = circunscripcion;
+        this.id = id;
+        this.nombre = nombre;
+        this.candidato = candidato;
+    }
+}

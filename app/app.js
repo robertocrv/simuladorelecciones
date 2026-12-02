@@ -13,6 +13,7 @@ for (let i = 0; i < partidos.length; i++) {
     for (let j = 0; j < organizaciones.length; j++) {
         if (organizaciones[j][1].toLowerCase() === partidos[i][2].toLowerCase()) {
             siglas = organizaciones[j][0];
+            break;
         }
     }
 

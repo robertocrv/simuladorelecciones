@@ -1,55 +1,55 @@
 const candidatos = [
   // 1. Partido Socialista Obrero Español (PSOE)
-  { nombre: "Amparo", apellidos: "Torres Valencoso", partido: "PSOE" },
-  { nombre: "Javier", apellidos: "Navarro López", partido: "PSOE" },
-  { nombre: "María Luscinda", apellidos: "Carreres Villena", partido: "PSOE" },
-  { nombre: "Eliseo Francisco", apellidos: "Fernández Medina", partido: "PSOE" },
+  ["Amparo", "Torres Valencoso", "PSOE"],
+  ["Javier", "Navarro López", "PSOE"],
+  ["María Luscinda", "Carreres Villena", "PSOE"],
+  ["Eliseo Francisco", "Fernández Medina", "PSOE"],
 
   // 2. Frente Obrero (FO)
-  { nombre: "Adrián", apellidos: "Moreno Contreras", partido: "FO" },
-  { nombre: "Coral", apellidos: "Matas Martínez", partido: "FO" },
-  { nombre: "David", apellidos: "Heras Martínez", partido: "FO" },
-  { nombre: "Tania", apellidos: "Arroyo Laguna", partido: "FO" },
+  ["Adrián", "Moreno Contreras", "FO"],
+  ["Coral", "Matas Martínez", "FO"],
+  ["David", "Heras Martínez", "FO"],
+  ["Tania", "Arroyo Laguna", "FO"],
 
   // 3. Se Acabó la Fiesta (SALF)
-  { nombre: "Isabel", apellidos: "Ferrer de la Cruz", partido: "SALF" },
-  { nombre: "José Manuel", apellidos: "Palacios Cano", partido: "SALF" },
-  { nombre: "Francisco", apellidos: "Hernández Sanz", partido: "SALF" },
-  { nombre: "Arturo", apellidos: "Carrasco Mialdea", partido: "SALF" },
+  ["Isabel", "Ferrer de la Cruz", "SALF"],
+  ["José Manuel", "Palacios Cano", "SALF" ],
+  ["Francisco", "Hernández Sanz", "SALF"],
+  ["Arturo", "Carrasco Mialdea", "SALF"],
 
   // 4. Por un Mundo Más Justo (MUNDO+JUSTO)
-  { nombre: "Alberto", apellidos: "Martínez Cuartero", partido: "MUNDO+JUSTO" },
-  { nombre: "Lissbeth María", apellidos: "Reyes Agurcia", partido: "MUNDO+JUSTO" },
-  { nombre: "Pablo", apellidos: "Madrigal Cuartero", partido: "MUNDO+JUSTO" },
-  { nombre: "Carmenza", apellidos: "Agudelo Ramírez", partido: "MUNDO+JUSTO" },
+  ["Alberto", "Martínez Cuartero", "MUNDO+JUSTO"],
+  ["Lissbeth María", "Reyes Agurcia", "MUNDO+JUSTO"],
+  ["Pablo", "Madrigal Cuartero", "MUNDO+JUSTO"],
+  ["Carmenza", "Aguelo Ramírez", "MUNDO+JUSTO"],
 
   // 5. Vox (VOX)
-  { nombre: "Rubén", apellidos: "Herrero de Castro", partido: "VOX" },
-  { nombre: "María Pilar", apellidos: "Grande Alcarria", partido: "VOX" },
-  { nombre: "Faustino", apellidos: "Moreno Mas", partido: "VOX" },
-  { nombre: "María", apellidos: "Martínez García", partido: "VOX" },
+  ["Rubén", "Herrero de Castro", "VOX"],
+  ["María Pilar", "Grande Alcarria", "VOX"],
+  ["Faustino", "Moreno Mas", "VOX"],
+  ["María", "Martínez García", "VOX"],
 
   // 6. Podemos (PODEMOS)
-  { nombre: "Luisa María", apellidos: "García Tárraga", partido: "PODEMOS" },
-  { nombre: "José Antonio", apellidos: "Costa Facal", partido: "PODEMOS" },
-  { nombre: "Susana María", apellidos: "Sánchez García", partido: "PODEMOS" },
-  { nombre: "Manuel", apellidos: "Herreros Muñoz", partido: "PODEMOS" },
+  ["Luisa María", "García Tárraga", "PODEMOS"],
+  ["José Antonio", "Costa Facal", "PODEMOS"],
+  ["Susana María", "Sánchez García", "PODEMOS"],
+  ["Manuel", "Herreros Muñoz", "PODEMOS"],
 
   // 7. Partido Animalista con el Medio Ambiente (PACMA)
-  { nombre: "María de los Llanos", apellidos: "Soriano García", partido: "PACMA" },
-  { nombre: "Laureano", apellidos: "Zafrilla López", partido: "PACMA" },
-  { nombre: "Lidia", apellidos: "Serrano Moreno", partido: "PACMA" },
-  { nombre: "Javier", apellidos: "Bautista Giménez", partido: "PACMA" },
+  ["María de los Llanos", "Soriano García", "PACMA"],
+  ["Laureano", "Zafrilla López", "PACMA"],
+  ["Lidia", "Serrano Moreno", "PACMA"],
+  ["Javier", "Bautista Giménez", "PACMA"],
 
   // 8. Partido Popular (PP)
-  { nombre: "Francisco", apellidos: "Navarro Cebrián", partido: "PP" },
-  { nombre: "María Carmen", apellidos: "Navarro Lacoba", partido: "PP" },
-  { nombre: "Javier", apellidos: "Sánchez Roselló", partido: "PP" },
-  { nombre: "Josefa", apellidos: "Montes Marco", partido: "PP" },
+  ["Francisco", "Navarro Cebrián", "PP"],
+  ["María Carmen", "Navarro Lacoba", "PP"],
+  ["Javier", "Sánchez Roselló", "PP"],
+  ["Josefa", "Montes Marco", "PP"],
 
   // 9. Frente Amplio (FA)
-  { nombre: "Juan", apellidos: "Blanco Castellanos", partido: "FA" },
-  { nombre: "Ester", apellidos: "Navarro Rodenas", partido: "FA" },
-  { nombre: "Jose Vicente", apellidos: "Galera García", partido: "FA" },
-  { nombre: "Laura", apellidos: "Fernández Giner", partido: "FA" }
+  ["Juan", "Blanco Castellanos", "FA"],
+  ["Ester", "Navarro Rodenas", "FA"],
+  ["Jose Vicente", "Galera García", "FA"],
+  ["Laura", "Fernández Giner", "FA"]
 ];

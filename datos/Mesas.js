@@ -1,4 +1,5 @@
 // Array de datos literales: [id, municipio, numeroMesa]
+
 const mesas = [
   [1, "Abengibre", 1],
   [2, "Alatoz", 1],

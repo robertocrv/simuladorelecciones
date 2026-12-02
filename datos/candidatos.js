@@ -1,54 +1,57 @@
+// Array de datos literales: [nombre, apellidos, partido]
 
-// 1. Partido Socialista Obrero Español (PSOE)
-const c1 = new Candidato("Amparo", "Torres Valencoso");
-const c2 = new Candidato("Javier", "Navarro López");
-const c3 = new Candidato("María Luscinda", "Carreres Villena");
-const c4 = new Candidato("Eliseo Francisco", "Fernández Medina");
+const candidatos = [
+  // 1. Partido Socialista Obrero Español (PSOE)
+  ["Amparo", "Torres Valencoso", "PSOE"],
+  ["Javier", "Navarro López", "PSOE"],
+  ["María Luscinda", "Carreres Villena", "PSOE"],
+  ["Eliseo Francisco", "Fernández Medina", "PSOE"],
 
-// 2. Frente Obrero (FO)
-const c5 = new Candidato("Adrián", "Moreno Contreras");
-const c6 = new Candidato("Coral", "Matas Martínez");
-const c7 = new Candidato("David", "Heras Martínez");
-const c8 = new Candidato("Tania", "Arroyo Laguna");
+  // 2. Frente Obrero (FO)
+  ["Adrián", "Moreno Contreras", "FO"],
+  ["Coral", "Matas Martínez", "FO"],
+  ["David", "Heras Martínez", "FO"],
+  ["Tania", "Arroyo Laguna", "FO"],
 
-// 3. Se Acabó la Fiesta (SALF)
-const c9 = new Candidato("Isabel", "Ferrer de la Cruz");
-const c10 = new Candidato("José Manuel", "Palacios Cano");
-const c11 = new Candidato("Francisco", "Hernández Sanz");
-const c12 = new Candidato("Arturo", "Carrasco Mialdea");
+  // 3. Se Acabó la Fiesta (SALF)
+  ["Isabel", "Ferrer de la Cruz", "SALF"],
+  ["José Manuel", "Palacios Cano", "SALF" ],
+  ["Francisco", "Hernández Sanz", "SALF"],
+  ["Arturo", "Carrasco Mialdea", "SALF"],
 
-// 4. Por un Mundo Más Justo (MUNDO+JUSTO)
-const c13 = new Candidato("Alberto", "Martínez Cuartero");
-const c14 = new Candidato("Lissbeth María", "Reyes Agurcia");
-const c15 = new Candidato("Pablo", "Madrigal Cuartero");
-const c16 = new Candidato("Carmenza", "Agudelo Ramírez");
+  // 4. Por un Mundo Más Justo (MUNDO+JUSTO)
+  ["Alberto", "Martínez Cuartero", "MUNDO+JUSTO"],
+  ["Lissbeth María", "Reyes Agurcia", "MUNDO+JUSTO"],
+  ["Pablo", "Madrigal Cuartero", "MUNDO+JUSTO"],
+  ["Carmenza", "Aguelo Ramírez", "MUNDO+JUSTO"],
 
-// 5. Vox (VOX)
-const c17 = new Candidato("Rubén", "Herrero de Castro");
-const c18 = new Candidato("María Pilar", "Grande Alcarria");
-const c19 = new Candidato("Faustino", "Moreno Mas");
-const c20 = new Candidato("María", "Martínez García");
+  // 5. Vox (VOX)
+  ["Rubén", "Herrero de Castro", "VOX"],
+  ["María Pilar", "Grande Alcarria", "VOX"],
+  ["Faustino", "Moreno Mas", "VOX"],
+  ["María", "Martínez García", "VOX"],
 
-// 6. Podemos (PODEMOS)
-const c21 = new Candidato("Luisa María", "García Tárraga");
-const c22 = new Candidato("José Antonio", "Costa Facal");
-const c23 = new Candidato("Susana María", "Sánchez García");
-const c24 = new Candidato("Manuel", "Herreros Muñoz");
+  // 6. Podemos (PODEMOS)
+  ["Luisa María", "García Tárraga", "PODEMOS"],
+  ["José Antonio", "Costa Facal", "PODEMOS"],
+  ["Susana María", "Sánchez García", "PODEMOS"],
+  ["Manuel", "Herreros Muñoz", "PODEMOS"],
 
-// 7. Partido Animalista con el Medio Ambiente (PACMA)
-const c25 = new Candidato("María de los Llanos", "Soriano García");
-const c26 = new Candidato("Laureano", "Zafrilla López");
-const c27 = new Candidato("Lidia", "Serrano Moreno");
-const c28 = new Candidato("Javier", "Bautista Giménez");
+  // 7. Partido Animalista con el Medio Ambiente (PACMA)
+  ["María de los Llanos", "Soriano García", "PACMA"],
+  ["Laureano", "Zafrilla López", "PACMA"],
+  ["Lidia", "Serrano Moreno", "PACMA"],
+  ["Javier", "Bautista Giménez", "PACMA"],
 
-// 8. Partido Popular (PP)
-const c29 = new Candidato("Francisco", "Navarro Cebrián");
-const c30 = new Candidato("María Carmen", "Navarro Lacoba");
-const c31 = new Candidato("Javier", "Sánchez Roselló");
-const c32 = new Candidato("Josefa", "Montes Marco");
+  // 8. Partido Popular (PP)
+  ["Francisco", "Navarro Cebrián", "PP"],
+  ["María Carmen", "Navarro Lacoba", "PP"],
+  ["Javier", "Sánchez Roselló", "PP"],
+  ["Josefa", "Montes Marco", "PP"],
 
-// 9. Frente Amplio (FA)
-const c33 = new Candidato("Juan", "Blanco Castellanos");
-const c34 = new Candidato("Ester", "Navarro Rodenas");
-const c35 = new Candidato("Jose Vicente", "Galera García");
-const c36 = new Candidato("Laura", "Fernández Giner");
+  // 9. Frente Amplio (FA)
+  ["Juan", "Blanco Castellanos", "FA"],
+  ["Ester", "Navarro Rodenas", "FA"],
+  ["Jose Vicente", "Galera García", "FA"],
+  ["Laura", "Fernández Giner", "FA"]
+];

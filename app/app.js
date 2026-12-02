@@ -7,5 +7,14 @@ for (let i = 0; i < personas.length; i++) {
 // INSTANCIAS OBJETOS PARTIDOS --> partidos
 const objPartidos = [];
 for (let i = 0; i < partidos.length; i++) {
-    objPartidos.push(new Partido(partidos[i][0], partidos[i][1], partidos[i][2]));
+
+    let siglas = "";
+
+    for (let j = 0; j < organizaciones.length; j++) {
+        if (organizaciones[j][1].toLowerCase() === partidos[i][2].toLowerCase()) {
+            siglas = organizaciones[j][0];
+        }
+    }
+
+    objPartidos.push(new Partido(partidos[i][0], partidos[i][1], partidos[i][2], siglas));
 }

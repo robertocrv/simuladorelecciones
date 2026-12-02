@@ -41,4 +41,5 @@ const organizaciones = [
   ["ANDALUCÍA POR SÍ", "Andalucía Por Sí"],
   ["FORO", "Foro Asturias"],
   ["EV", "Existe - Coalición Existe"],
+  ["FA", "Frente Amplio"],
 ];

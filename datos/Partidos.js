@@ -1,6 +1,7 @@
 /* Programa de Arturo */
  
 
+// Array de arrays  localidad, id, siglas, nombre
 
 const partidos = [
     ["Albacete", 1, "Partido Socialista Obrero Español"],
@@ -13,5 +14,3 @@ const partidos = [
     ["Albacete", 8, "Partido Popular"],
     ["Albacete", 9, "Frente Amplio"]
 ];
-// Array de arrays  localidad, id, siglas, nombre
-console.log(partidos);

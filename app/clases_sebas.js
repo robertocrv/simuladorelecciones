@@ -60,3 +60,4 @@ const mapaOrganizaciones = new Map();
 listaPartidos.forEach(partido => {
     mapaOrganizaciones.set(partido.siglas, partido);
 });
+

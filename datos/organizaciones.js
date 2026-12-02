@@ -46,9 +46,4 @@
   ["EV", "Existe - Coalición Existe"],
 ];
 
-// Objeto map con la clave sigla valor objeto organizacion
-const mapaOrganizaciones = new Map();
 
-listaPartidos.forEach((partido) => {
-  mapaOrganizaciones.set(partido.siglas, partido);
-});

@@ -13,5 +13,3 @@ const partidos = [
     ["Albacete", 8, "Partido Popular"],
     ["Albacete", 9, "Frente Amplio"]
 ];
-// Array de arrays  localidad, id, siglas, nombre
-console.log(partidos);

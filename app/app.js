@@ -1,18 +1,26 @@
+//INSTANCIAS OBJETOS PERSONA --> personas
+const objetosPersona = [];
 
-const personas = []; 
-
-for (let i = 1; i <= 10000; i++) {
-    personas.push(eval("p" + i));
+for (let i = 0; i < personas.length; i++) {
+    objetosPersona.push(new Persona(personas[i][0], personas[i][1], personas[i][2], personas[i][3], personas[i][4]));
 }
 
+console.log(objetosPersona);
+console.log("La persona en la posición 0 es mayor de edad: " + objetosPersona[0].esMayor());
 
-// YA TENEMOS LOS OBJETOS PERSONAS EN EL ARRAY personas.
+//INSTANCIO OBJETOS PARTIDO
+const objetosPatido=[];
 
-// const pers1 = new Persona("Roberto","Ruiz","44","asdfadsf","02002");
-// personas.push(pers1);
+for(let i=0; i<partidos.length; i++){
+    //let siglas = organizaciones.reduce((ant, organizacion)=>organizacion[1].toLowerCase()==partidos[i][2].toLowerCase() ? organizacion[0] : ant,"");
+    let siglas = "";
+    for(let j=0; j<organizaciones.lenght; j++){
+        if(organizacion[j][1].toLowerCase==partidos[i][2].toLowerCase()){
+            siglas=organizaciones[j][0];
+            break;
+        }
+    }
+    objetosPatido.push(new Partido(partidos[i][0], partidos[i][1], partidos[i][2], siglas));
+}
 
-console.log(personas);
-console.log(personas[0].edad + " --> "+ personas[0].esMayor());
-
-
-
+console.log(objetosPatido);

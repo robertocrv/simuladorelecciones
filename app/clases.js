@@ -1,19 +1,32 @@
 class Persona{
-    constructor(nombre, apellidos, edad, dni, cp){
+    constructor(nombre, apellidos, fecha_nac, dni, cp){
         this.nombre = nombre;
         this.apellidos = apellidos;
-        this.edad = edad;
+        this.fecha_nac = fecha_nac;
         this.dni = dni;
         this.cp = cp;
     }
 
     esMayor(){
-        if(this.edad>=18) return true;
+        if(this.muestraEdad()>=18) return true;
         else return false;
     }
 
     esMenor(){
-        return (this.edad<18);
+        if(this.muestraEdad()<18) return true;
+        else return false;
+    }
+
+    muestraEdad(){
+        let dia=this.fecha_nac.split("/")[0];
+        let mes=this.fecha_nac.split("/")[1];
+        let year=this.fecha_nac.split("/")[2];
+
+        let fecha=new Date(year, mes-1, dia);
+        let ahora=Date.now();
+        let edad = (ahora - fecha)/1000/60/60/24/365;
+        //console.log(edad);
+        return edad;
     }
 }
 
@@ -25,10 +38,10 @@ class organizacion {
 }
 
 class Partido {
-    constructor(circunscripcion, id, nombre, candidato = null) {
+    constructor(circunscripcion, id, nombre, siglas) {
         this.circunscripcion = circunscripcion;
         this.id = id;
         this.nombre = nombre;
-        this.candidato = candidato;
+        this.siglas = siglas;
     }
 }

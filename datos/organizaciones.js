@@ -1,7 +1,7 @@
 // Listado de principales partidos y coaliciones en España (según datos de la JEC / Congreso)
 
 // --- Más representados
-[
+const organizaciones = [
   ["PP", "Partido Popular"],
   ["PSOE", "Partido Socialista Obrero Español"],
   ["VOX", "Vox"],
@@ -44,11 +44,5 @@
   ["ANDALUCÍA POR SÍ", "Andalucía Por Sí"],
   ["FORO", "Foro Asturias"],
   ["EV", "Existe - Coalición Existe"],
+  ["FA", "Frente Amplio"]
 ];
-
-// Objeto map con la clave sigla valor objeto organizacion
-const mapaOrganizaciones = new Map();
-
-listaPartidos.forEach((partido) => {
-  mapaOrganizaciones.set(partido.siglas, partido);
-});

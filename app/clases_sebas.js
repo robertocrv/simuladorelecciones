@@ -61,3 +61,15 @@ listaPartidos.forEach(partido => {
     mapaOrganizaciones.set(partido.siglas, partido);
 });
 
+// Clase circunscripción
+class Circunscripcion {
+  constructor(nombre, censo, personasAElegir, mesas = []) {
+    if (!Array.isArray(mesas)) {
+      throw new TypeError("El parámetro 'mesas' debe ser un array de instancias de Mesa.");
+    }
+    this.nombre = nombre;
+    this.censo = censo;
+    this.personasAElegir = personasAElegir;
+    this.mesas = mesas;
+  }
+}

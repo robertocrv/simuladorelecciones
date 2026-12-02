@@ -37,3 +37,20 @@ class Personas{
         return anios;
     }
 }
+
+
+class organizacion {
+    constructor(siglas, nombre) {
+        this.siglas = siglas;
+        this.nombre = nombre;
+    }
+}
+
+class Partido {
+    constructor(circunscripcion, id, nombre, siglas) {
+        this.circunscripcion = circunscripcion;
+        this.id = id;
+        this.nombre = nombre;
+        this.siglas = siglas;
+    }
+}

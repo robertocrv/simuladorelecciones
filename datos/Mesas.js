@@ -1,5 +1,5 @@
 // Array de datos literales: [id, municipio, numeroMesa]
-const datosMesas = [
+const mesas = [
   [1, "Abengibre", 1],
   [2, "Alatoz", 1],
   [3, "Albacete", 1],

@@ -10,7 +10,7 @@ class Circunscripcion {
   }
 }
 
-const datosCircunscripciones = [
+const circunscripciones = [
   { nombre: "A Coruña", censo: 0, escanos: 8 },
   { nombre: "Álava", censo: 0, escanos: 4 },
   { nombre: "Albacete", censo: 0, escanos: 4 },

@@ -1,3 +1,4 @@
+// Array de datos literales: [nombre, municipio, fechaNacimiento, dni, codigoPostal]
 const personas = [
     ["Candela", "Villalba Calvo", "31/01/1983", "15368115K", "02002"],
     ["Margarita", "Rivera Guzmán", "14/05/1951", "87272846J", "02006"],

@@ -1,16 +1,3 @@
-//hacer array de datos con otro array dentro, eliminir el censo, hacerlo solo de albacete
-class Circunscripcion {
-  constructor(codigo, nombre, personasAElegir, mesas = []) {
-    if (!Array.isArray(mesas)) {
-      throw new TypeError("El parámetro 'mesas' debe ser un array de instancias de Mesa.");
-    }
-    this.codigo = codigo;
-    this.nombre = nombre;
-    this.personasAElegir = personasAElegir;
-    this.mesas = mesas;
-  }
-}
-
 // Array de arrays: [codigo, nombre, personasAElegir, [mesas]]
 const datosCircunscripciones = [
   ["02001", "Abengibre", 7, ["Mesa 1-A"]],

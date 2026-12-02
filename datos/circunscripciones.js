@@ -1,4 +1,4 @@
-//hacer array de datos con otro array dentro, eliminir el censo y añadir un codigo de circunscripcion, hacerlo solo de albacete
+//hacer array de datos con otro array dentro, eliminir el censo, hacerlo solo de albacete
 class Circunscripcion {
   constructor(codigo, nombre, personasAElegir, mesas = []) {
     if (!Array.isArray(mesas)) {

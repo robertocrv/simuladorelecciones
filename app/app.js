@@ -1,32 +1,33 @@
-
-const objetoPersona = []; 
+// INSTACION OBJETOS PERSONA --> personas
+const objetosPersona = []; 
 
 for (let i = 0; i < personas.length; i++) {
-    objetoPersona.push(new Personas(personas[i][0], personas[i][1], personas[i][2], personas[i][3], personas[i][4]));
+    objetosPersona.push(new Persona(personas[i][0],personas[i][1],personas[i][2],personas[i][3],personas[i][4]));
 }
 
+console.log(objetosPersona);
+console.log("La persona en la posicion 0 es mayor: "+objetosPersona[0].esMayor())
 
-// YA TENEMOS LOS OBJETOS PERSONAS EN EL ARRAY objetosPersona.
-
-// const pers1 = new Persona("Roberto","Ruiz","44","asdfadsf","02002");
-// personas.push(pers1);
-
-console.log(objetoPersona);
-console.log(personas[0].edad + " --> "+ personas[0].esMayor());
-
-
-//instancia de objetos partidos
-
+// INSTANCIO OBJETOS PARTIDOS
+//partidos
+//organizaciones
 const objetosPartido = [];
 
-for(let i = 0; i<partidos.length; i++){
+for(let i=0;i<partidos.length;i++){
 
-    let siglas= organizaciones.reduce((acu, organizacion)=> organizacion[1] == partidos[i][2] ? organizacion[0] :  acu);
+    //let siglas=organizaciones.reduce((acu,organizacion)=>organizacion[1].toLowerCase()==partidos[i][2].toLowerCase() ? organizacon[0] : acu ,"");
 
-
-
-    let part= new Partido(partidos[i][0],partidos[i][1],partidos[i][2]);
-    objetosPartido.push();
+    let siglas="";
+    for(let j=0;j<organizaciones.length;j++){
+        if(organizaciones[j][1].toLowerCase()==partidos[i][2].toLowerCase()){
+           siglas=organizaciones[j][0]; 
+           break;
+        } 
+    }
+    
+    let part=new Partido(partidos[i][0],partidos[i][1],partidos[i][2],siglas);
+    objetosPartido.push(part);
 }
 
+console.log(objetosPartido);
 

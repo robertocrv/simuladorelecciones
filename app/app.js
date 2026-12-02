@@ -1,28 +1,30 @@
 // INSTACION OBJETOS PERSONA --> PERSONAS
-const personas = []; 
+const objPersona = []; 
 
-for (let i = 1; i <= 10000; i++) {
-    personas.push(eval("p" + i));
+for (let i = 0; i < personas.length; i++) {
+    objPersona.push(new Persona(personas[i][1], personas[i][2], personas[i][3], personas[i][4]));
 }
 
+console.log(objPersona);
 
-// INSTANCIAS OBJETO ORGANIZACIONES --> mapaOrganizaciones
-const listaPartidos = [
-    PP, PSOE, VOX, SUMAR, PODEMOS,
-    IU, PACMA, CS, SALF, FO,
-    RECORTES_CERO, PCTE, PUMJ, FE_DE_LAS_JONS, ESCANOS_EN_BLANCO,
-    ERC, JUNTS, EH_BILDU, EAJ_PNV, BNG,
-    CCa, UPN, COMPROMIS, MAS_MADRID, COMUNS,
-    CUP, TERUEL_EXISTE, SORIA_YA, PRC, NC_BC,
-    PAR, CHA, MES, GBai, UPL,
-    XAV, ADELANTE_ANDALUCIA, ANDALUCIA_POR_SI, FORO, EV
-];
+console.log("La persona en la posición 0 es mayor: " + objPersona[0].esMayor());
 
-const mapaOrganizaciones = new Map();
+//Partidos
+const objPartido = [];
 
-listaPartidos.forEach(partido => {
-    mapaOrganizaciones.set(partido.siglas, partido);
-});
+for(let i = 0; i< partidos.length; i++){
+    
+    let siglas = "";
 
-console.log(personas);
-console.log(personas[0].edad + " --> "+ personas[0].esMayor());
+    for(let j = 0; j< organizaciones.length; j++){
+        if(organizaciones[j][1].toLowerCase() == partidos[i][2].toLowerCase()){
+            siglas = organizaciones[j][0];
+            break;
+        }
+    }
+    
+    let part = new Partido(partidos[i][0], partidos[i][1], partidos[i][2], partidos[i][3]);
+    objPartido.push(part);
+}
+
+console.log(objPartido);

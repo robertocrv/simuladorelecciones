@@ -18,7 +18,7 @@ class Persona {
 }
 
 
-class organizacion {
+class Organizacion {
     constructor(siglas, nombre) {
         this.siglas = siglas;
         this.nombre = nombre;

@@ -1,47 +1,75 @@
 // Instancia de la clase Persona 
+// INSTACION OBJETOS PERSONA --> personas
+const objetosPersona = []; 
 
-/* const objetoPersona = []; 
-
-for (let i = 0; i <= personas.length; i++) {
-    objetoPersona.push(new Persona(personas[i][0], personas[i][1], personas[i][2], personas[i][3], personas[i][4]));
+for (let i = 0; i < personas.length; i++) {
+    objetosPersona.push(new Persona(personas[i][0],personas[i][1],personas[i][2],personas[i][3],personas[i][4]));
+    
 }
 
-// Instancia de la clase Organización
-// Array 
-const listaPartidos = [
-    PP, PSOE, VOX, SUMAR, PODEMOS,
-    IU, PACMA, CS, SALF, FO,
-    RECORTES_CERO, PCTE, PUMJ, FE_DE_LAS_JONS, ESCANOS_EN_BLANCO,
-    ERC, JUNTS, EH_BILDU, EAJ_PNV, BNG,
-    CCa, UPN, COMPROMIS, MAS_MADRID, COMUNS,
-    CUP, TERUEL_EXISTE, SORIA_YA, PRC, NC_BC,
-    PAR, CHA, MES, GBai, UPL,
-    XAV, ADELANTE_ANDALUCIA, ANDALUCIA_POR_SI, FORO, EV
-];
+console.log(objetosPersona[0]);
+console.log("La persona en la posicion 0 es mayor: "+objetosPersona[0].esMayorDeEdad())
 
-// Mapa  
-const mapaOrganizaciones = new Map();
-listaPartidos.forEach(partido => {
-    mapaOrganizaciones.set(partido.siglas, partido);
+// INSTANCIO OBJETOS PARTIDOS
+//partidos
+//organizaciones
+const objetosPartido = [];
+
+for(let i=0;i<partidos.length;i++){
+
+    //let siglas=organizaciones.reduce((acu,organizacion)=>organizacion[1].toLowerCase()==partidos[i][2].toLowerCase() ? organizacon[0] : acu ,"");
+
+    let siglas="";
+    for(let j=0;j<organizaciones.length;j++){
+        if(organizaciones[j][1].toLowerCase()==partidos[i][2].toLowerCase()){
+           siglas=organizaciones[j][0]; 
+           break;
+        } 
+    }
+    
+    let part=new Partido(partidos[i][0],partidos[i][1],partidos[i][2],siglas);
+    objetosPartido.push(part);
+}
+
+console.log(objetosPartido);
+
+
+// Creación de objetos Candidato
+const objetosCandidato = [];
+
+const contadorPosicion =new Map();
+
+for (let i = 0; i < candidatos.length; i++) {
+  let orden=0;
+  if(contadorPosicion.has(candidatos[i][2])){
+      orden= contadorPosicion.get(candidatos[i][2])+1;
+      contadorPosicion.set(candidatos[i][2],orden);
+    }else{
+      orden=1;
+      contadorPosicion.set(candidatos[i][2],orden);
+
+    }
+
+    let candidato = new Candidato(candidatos[i][0], candidatos[i][1], candidatos[i][2],orden);
+    objetosCandidato.push(candidato);
+}
+console.log(objetosCandidato);
+
+objetosPartido.forEach((p)=>{
+  let candidatosFiltrados = objetosCandidato.filter((c)=>{return p.siglas==c.siglas});
+  candidatosFiltrados.forEach((c)=>{
+    p.asignarCandidato(c);
+  });
+
 });
 
-// Clase circunscripción
-class Circunscripcion {
-  constructor(nombre, censo, personasAElegir, mesas = []) {
-    if (!Array.isArray(mesas)) {
-      throw new TypeError("El parámetro 'mesas' debe ser un array de instancias de Mesa.");
-    }
-    this.nombre = nombre;
-    this.censo = censo;
-    this.personasAElegir = personasAElegir;
-    this.mesas = mesas;
-  }
-}
-// Clase Partido
+console.log(objetosPartido)
 
-// YA TENEMOS LOS OBJETOS PERSONAS EN EL ARRAY personas.
+// Mesas
+// datosMesas
+const objetosMesas=[];
 
-// const pers1 = new Persona("Sebas","Nuñez","21","77636092Y","02400");
-*/
-
-
+datosMesas.forEach((m,i)=>{
+  objetosMesas.push(new MesaElectorales(m[0],m[1],m[2]))
+})
+console.log(objetosMesas);

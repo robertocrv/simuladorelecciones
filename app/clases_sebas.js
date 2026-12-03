@@ -46,10 +46,64 @@ class organizacion {
 }
 
 class Partido {
-    constructor(circunscripcion, id, nombre, candidato = null) {
+    constructor(circunscripcion, id, nombre, siglas) {
         this.circunscripcion = circunscripcion;
         this.id = id;
         this.nombre = nombre;
-        this.candidato = candidato;
+        this.siglas = siglas;
+        this.candidatos = [];
     }
+    asignarCandidato(candidato) {
+        this.candidatos.push(candidato);
+    }
+
+    eliminarCandidato(candidato) {
+        // Opcion 1
+        
+        let indiceBorrar=null
+        this.candidatos.forEach((c,index)=>{
+            if(c.nombre== candidato.nombre && c.apellidos==candidato.apellidos){
+                // elimino esa fila
+                indiceBorrar=index
+            }
+
+        });
+        
+
+        // Opcion 2
+
+        // let indiceBorrar= this.candidatos.findIndex((c)=>candidato===c);
+        // this.candidatos.splice(indiceBorrar,1);
+
+        // Opcion 3
+        /*
+        this.candidatos.forEach((c,index)=>{
+            if(c.nombre== candidato.nombre && c.apellidos==candidato.apellidos){
+                // elimino esa fila
+                this.candidatos.splice(index,1);
+            }
+
+        });
+        */
+    }
+}
+
+class Candidato{
+    constructor(nombre, apellidos, siglas,orden=1){
+    this.nombre= nombre;
+    this.apellidos= apellidos;
+    this.siglas= siglas;
+    this.orden=orden;
+    }
+}
+
+// mesas
+class MesaElectorales{
+
+    constructor(id,localidad,numeroMesa){
+        this.id=id;
+        this.localidad=localidad;
+        this.numeroMesa=numeroMesa;
+    }
+
 }

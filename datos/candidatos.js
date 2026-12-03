@@ -20,10 +20,10 @@ const candidatos = [
   ["Arturo", "Carrasco Mialdea", "SALF"],
 
   // 4. Por un Mundo Más Justo (MUNDO+JUSTO)
-  ["Alberto", "Martínez Cuartero", "MUNDO+JUSTO"],
-  ["Lissbeth María", "Reyes Agurcia", "MUNDO+JUSTO"],
-  ["Pablo", "Madrigal Cuartero", "MUNDO+JUSTO"],
-  ["Carmenza", "Aguelo Ramírez", "MUNDO+JUSTO"],
+  ["Alberto", "Martínez Cuartero", "PUM+J"],
+  ["Lissbeth María", "Reyes Agurcia", "PUM+J"],
+  ["Pablo", "Madrigal Cuartero", "PUM+J"],
+  ["Carmenza", "Aguelo Ramírez", "PUM+J"],
 
   // 5. Vox (VOX)
   ["Rubén", "Herrero de Castro", "VOX"],

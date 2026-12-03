@@ -28,6 +28,8 @@ class Persona {
     }
 }
 
+
+
 // CLASE PARTIDO
 class Partido {
     constructor(circunscripcion, id, nombre, siglas) {
@@ -35,12 +37,30 @@ class Partido {
         this.id = id;
         this.nombre = nombre;
         this.siglas = siglas;
+        this.candidatos = [];
+    }
+
+    asignarCandidato(candidato) {
+        this.candidatos.push(candidato);
+    }
+
+    eliminarCandidato(candidato) {
+        let indiceBorrar = candidato.findIndex((c)=> candidato === c);
+        this.candidatos.splice(indiceBorrar, 1);
     }
 }
 
 
 
-
+// CLASE CANDIDATO
+class Candidato {
+    constructor(nombre, apellidos, siglas, orden) {
+        this.nombre = nombre;
+        this.apellidos = apellidos;
+        this.siglas = siglas;
+        this.orden = orden;
+    }
+}
 
 class organizacion {
     constructor(siglas, nombre) {

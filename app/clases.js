@@ -62,10 +62,13 @@ class Candidato {
     }
 }
 
-class organizacion {
-    constructor(siglas, nombre) {
-        this.siglas = siglas;
-        this.nombre = nombre;
+
+
+// CLASE MESA
+class Mesa {
+    constructor(id, localidad, numeroMesa) {
+        this.id = id;
+        this.localidad = localidad;
+        this.numeroMesa = numeroMesa;
     }
 }
-

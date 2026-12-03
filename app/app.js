@@ -54,4 +54,7 @@ objPartidos.forEach((p) => {
 });
 
 
-console.log(objPartidos);
+
+// iNSTANCIAS OBJETOS MESAS --> mesas
+const objMesas = [];
+// HACER CON FOREACH

@@ -26,3 +26,38 @@ for (let i = 0; i < partidos.length; i++) {
 }
 
 console.log(objetosPartido);
+
+
+//CREAR CANDIDATOS Y ASOCIAR PARTIDOS
+const objetosCandidatos = [];
+const contadorPosicion = new Map();
+
+for (let i = 0; i < candidatos.length; i++) {
+    let orden = 1;
+
+    if (contadorPosicion.has(candidatos[i][2])) {
+        orden = contadorPosicion.get(candidatos[i][2]) + 1;
+        contadorPosicion.set(candidatos[i][2], orden);
+    } else {
+        contadorPosicion.set(candidatos[i][2], orden);
+    }
+
+    let cand = new Candidato(candidatos[i][0], candidatos[i][1], candidatos[i][2], orden);
+    objetosCandidatos.push(cand);
+}
+
+console.log(objetosCandidatos);
+
+objetosPartido.forEach((p) => {
+    let candidatosSeleccionados = objetosCandidatos.filter((c) => { return c.siglas == p.siglas });
+    candidatosSeleccionados.forEach((c) => p.asignarCandidato(c));
+});
+
+console.log(objetosPartido);
+
+//CREAR CRICUNSCRIPCIONES Y MESAS
+const objetosMesas = [];
+
+datosMesas.forEach((mesa,i) => {
+    objetosMesas.push(new MesaElectoral(mesas[0],mesas[1],mesas[2]));
+});

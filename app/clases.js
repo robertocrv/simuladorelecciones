@@ -44,5 +44,43 @@ class Partido {
         this.id = id;
         this.nombre = nombre;
         this.siglas = siglas;
+        this.candidatos = [];
+    }
+
+    asignarCandidato(candidato) {
+        this.candidatos.push(candidato);
+    }
+
+    eliminarCandidato(candidato) {
+        //OPCION 1
+        // let indiceBorrar = null;
+
+        // this.candidatos.forEach((c, index) => {
+        //     if (c.nombre == candidato.nombre && c.apellidos == candidato.apellidos) {
+        //         indiceBorrar = index;
+        //     }
+        // });
+
+        let indiceBorrar = this.candidatos.findIndex((c) => candidato == c);
+
+        this.candidatos.splice(indiceBorrar, 1);
+    }
+}
+
+
+class Candidato {
+    constructor(nombre, apellidos, siglas, orden = 1) {
+        this.nombre = nombre;
+        this.apellidos = apellidos;
+        this.siglas = siglas;
+        this.orden = orden;
+    }
+}
+
+class MesaElectoral {
+    constructor(id,localidad,numero) {
+        this.id = id;
+        this.localidad = localidad;
+        this.numero = numero;
     }
 }

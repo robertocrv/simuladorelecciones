@@ -15,8 +15,6 @@ const objetosPartido = [];
 
 for(let i=0;i<partidos.length;i++){
 
-    //let siglas=organizaciones.reduce((acu,organizacion)=>organizacion[1].toLowerCase()==partidos[i][2].toLowerCase() ? organizacon[0] : acu ,"");
-
     let siglas="";
     for(let j=0;j<organizaciones.length;j++){
         if(organizaciones[j][1].toLowerCase()==partidos[i][2].toLowerCase()){
@@ -24,10 +22,57 @@ for(let i=0;i<partidos.length;i++){
            break;
         } 
     }
-    
-    let part=new Partido(partidos[i][0],partidos[i][1],partidos[i][2],siglas);
-    objetosPartido.push(part);
+
+    objetosPartido.push(new Partido(partidos[i][0],partidos[i][1],partidos[i][2],siglas));
 }
 
 console.log(objetosPartido);
+
+
+// CREAR CANDIDATOS Y ASOCIAR A PARTIDOS
+// los candidatos estan en el array candidatos
+
+const objetosCandidatos=[];
+const contadorPosicion = new Map();
+
+for(let i=0;i<candidatos.length;i++){
+    let orden=0;
+    if(contadorPosicion.has(candidatos[i][2])){
+        orden=contadorPosicion.get(candidatos[i][2]);
+        orden+=1;
+        contadorPosicion.set(candidatos[i][2],orden)
+    }else{
+        orden=1;
+        contadorPosicion.set(candidatos[i][2],orden)
+    }
+    let cand = new Candidato(candidatos[i][0],candidatos[i][1],candidatos[i][2],orden)
+    objetosCandidatos.push(cand);
+}
+
+console.log(objetosCandidatos);
+
+
+objetosPartido.forEach((p)=>{ 
+    let candidatosSeleccionados=objetosCandidatos.filter((c)=>{ return c.siglas==p.siglas });
+    console.log(p.siglas,candidatosSeleccionados);
+    candidatosSeleccionados.forEach((c)=>{ p.asignarCandidato(c)});
+ });
+
+
+
+console.log(objetosPartido);
+
+// CREAR CIRCUNCRIPCIONES Y MESAS.
+//datosMesas
+const objetosMesas=[];
+
+datosMesas.forEach((mesa)=>{ 
+    objetosMesas.push(new MesaElectoral(mesa[0],mesa[1],mesa[2])) 
+});
+
+
+console.log(objetosMesas);
+
+
+
 

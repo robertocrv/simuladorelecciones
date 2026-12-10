@@ -59,5 +59,13 @@ console.log(objetosPartido);
 const objetosMesas = [];
 
 datosMesas.forEach((mesa,i) => {
-    objetosMesas.push(new MesaElectoral(mesas[0],mesas[1],mesas[2]));
+    objetosMesas.push(new MesaElectoral(mesa[0],mesa[1],mesa[2]));
 });
+
+console.log(objetosMesas);
+
+//GENERAR CENSO
+const censo= objetosPersona.filter((p) => p.esMayor());
+console.log("---------INICIO SIMULACIÓN---------");
+console.log("Personas Total: " + objetosPersona.length);
+console.log("Censo Total(Mayores de 18 años): " + censo.length);

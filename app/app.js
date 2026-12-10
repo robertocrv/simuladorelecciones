@@ -58,3 +58,8 @@ objPartidos.forEach((p) => {
 // iNSTANCIAS OBJETOS MESAS --> mesas
 const objMesas = [];
 // HACER CON FOREACH
+
+
+// GENERAR CENSO
+
+const censo = objPersonas.filter((p)=>p.esMayorDeEdad());

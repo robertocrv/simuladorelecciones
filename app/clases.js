@@ -66,9 +66,10 @@ class Candidato {
 
 // CLASE MESA
 class Mesa {
-    constructor(id, localidad, numeroMesa) {
+    constructor(id, localidad, numeroMesa, codigoPostal) {
         this.id = id;
         this.localidad = localidad;
         this.numeroMesa = numeroMesa;
+        this.codigoPostal = codigoPostal;
     }
 }

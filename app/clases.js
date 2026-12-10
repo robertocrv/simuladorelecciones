@@ -1,34 +1,37 @@
 class Persona{
-    constructor(nombre, apellidos, fecha_nac, dni, cp){
+
+    constructor(nombre, apellidos, fechaNacimiento, dni, cp){
         this.nombre = nombre;
         this.apellidos = apellidos;
-        this.fecha_nac = fecha_nac;
+        this.fechaNacimiento = fechaNacimiento;
         this.dni = dni;
         this.cp = cp;
+        this.asignadoEnMesa=false;
     }
 
     esMayor(){
-        if(this.muestraEdad()>=18) return true;
+        if(this.dameAnios()>=18) return true;
         else return false;
     }
 
     esMenor(){
-        if(this.muestraEdad()<18) return true;
-        else return false;
+        return (this.dameAnios()<18);
     }
 
-    muestraEdad(){
-        let dia=this.fecha_nac.split("/")[0];
-        let mes=this.fecha_nac.split("/")[1];
-        let year=this.fecha_nac.split("/")[2];
+    dameAnios(){
+        //"31/01/1983"
+        let dia=this.fechaNacimiento.split("/")[0];
+        let mes=this.fechaNacimiento.split("/")[1];
+        let anio=this.fechaNacimiento.split("/")[2];
 
-        let fecha=new Date(year, mes-1, dia);
+        let fecha=new Date(anio,mes-1,dia); 0-11
         let ahora=Date.now();
-        let edad = (ahora - fecha)/1000/60/60/24/365;
-        //console.log(edad);
-        return edad;
+        let anios = (ahora-fecha)/1000/60/60/24/365;
+        //console.log(anios);
+        return anios;
     }
 }
+
 
 class organizacion {
     constructor(siglas, nombre) {
@@ -43,5 +46,44 @@ class Partido {
         this.id = id;
         this.nombre = nombre;
         this.siglas = siglas;
+        this.candidatos=[];
+    }
+
+    asignarCandidato(candidato){
+        this.candidatos.push(candidato);
+    }
+
+    eliminarCandidato(candidato){
+        //OPCION 1
+        // this.candidatos.forEach((c,index,arr)=>{  
+        //     if(c.nombre==candidato.nombre && c.apellidos==candidato.apellidos){
+        //         // elimino esa fila
+        //         arr.splice(index,1);
+        //     }
+        // });
+
+        // OPCION 2
+        let indiceBorrar= this.candidatos.findIndex((c)=>candidato===c);
+        this.candidatos.splice(indiceBorrar,1);
+    }
+}
+
+class Candidato{
+    constructor(nombre, apellidos, siglas, orden=1){
+        this.nombre = nombre;
+        this.apellidos=apellidos;
+        this.siglas=siglas;
+        this.orden=orden;
+    }
+}
+
+
+class MesaElectoral{
+    constructor(id, localidad, numero,cp){
+        this.id=id;
+        this.localidad=localidad;
+        this.numero=numero;
+        this.cp=cp;
+        this.censo=[];
     }
 }

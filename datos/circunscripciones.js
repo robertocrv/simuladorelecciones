@@ -88,8 +88,3 @@ const datosCircunscripciones = [
   ["02086", "Yeste", 11, ["Mesa 1-A"]],
   ["02901", "Pozo Cañada", 11, ["Mesa 1-A"]]
 ];
-
-const circunscripciones = datosCircunscripciones.map(
-  ([codigo, nombre, personasAElegir, mesas]) =>
-    new Circunscripcion(codigo, nombre, personasAElegir, mesas)
-);

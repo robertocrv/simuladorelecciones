@@ -1,7 +1,4 @@
-// Listado de principales partidos y coaliciones en España (según datos de la JEC / Congreso)
-
-// --- Más representados
-const organizaciones = [
+const organizaciones=[
   ["PP", "Partido Popular"],
   ["PSOE", "Partido Socialista Obrero Español"],
   ["VOX", "Vox"],
@@ -44,5 +41,5 @@ const organizaciones = [
   ["ANDALUCÍA POR SÍ", "Andalucía Por Sí"],
   ["FORO", "Foro Asturias"],
   ["EV", "Existe - Coalición Existe"],
-  ["FA", "Frente Amplio"]
+  ["FA", "Frente Amplio"],
 ];

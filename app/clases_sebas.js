@@ -14,8 +14,6 @@ class Persona {
 
     esMayorDeEdad(){
         // "31/01/1983"
-        
-            console.log(this.dameAnios());
         if ( this.dameAnios() >= 18){
             return true;
         }else{

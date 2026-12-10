@@ -73,3 +73,9 @@ datosMesas.forEach((m,i)=>{
   objetosMesas.push(new MesaElectorales(m[0],m[1],m[2]))
 })
 console.log(objetosMesas);
+
+// generar censo 
+const censo = objetosPersona.filter((p)=>{p.esMayorDeEdad()});
+console.log("------ Censo ------");
+console.log("Personas mayores de edad: "+censo.length);
+console.log("Censo total"+objetosPersona.length );

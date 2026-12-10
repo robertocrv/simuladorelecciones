@@ -85,7 +85,7 @@ const personas = [
     ["Alberto", "Durán Lorenzo", "15/10/1968", "55531413Y", "02001"],
     ["Odette", "Solís Alarcón", "09/07/1957", "65439210R", "02400"],
     ["Felisa", "Garrido Medina", "29/07/1964", "45509904B", "02005"],
-    ["Estela", "Reyes Iglesias", "12/02/1984", "24289870F", "02006"],
+    ["Estela", "Reyes Iglesias", "12/02/2015", "24289870F", "02006"],
     ["Tadeo", "Mir Aldana", "05/08/1969", "08945456C", "02003"],
     ["Esperanza", "Borrás Heredia", "28/03/1944", "53843347W", "02006"],
     ["Zaida", "Jiménez Somoza", "02/02/1930", "89345706K", "02630"],

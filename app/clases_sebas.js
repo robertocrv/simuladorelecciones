@@ -14,6 +14,7 @@ class Persona {
 
     esMayorDeEdad(){
         // "31/01/1983"
+
         if ( this.dameAnios() >= 18){
             return true;
         }else{
@@ -30,8 +31,11 @@ class Persona {
         let mes = this.fehcaNacimiento.split("/")[1];
         let anio = this.fehcaNacimiento.split("/")[2];
 
-        let fechaNacimiento = new Date(anio, mes - 1, dia);
-        let anios = Date.now() /1000 / 60 / 60 / 24 / 365;
+        let fecha=new Date(anio,mes-1,dia); 0-11
+        let ahora=Date.now();
+        let anios = (ahora-fecha)/1000/60/60/24/365;
+        //console.log(anios);
+        return anios;
     }
 }
 
@@ -98,7 +102,7 @@ class Candidato{
 // mesas
 class MesaElectorales{
 
-    constructor(id,localidad,numeroMesa){
+    constructor(id,localidad,numeroMesa,cp){
         this.id=id;
         this.localidad=localidad;
         this.numeroMesa=numeroMesa;

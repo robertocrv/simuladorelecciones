@@ -5,6 +5,7 @@ class Persona {
         this.fechaNacimiento = fechaNacimiento;
         this.dni = dni;
         this.cp = cp;
+        this.asignadoEnMesa = false;
     }
 
     esMayor() {
@@ -78,9 +79,11 @@ class Candidato {
 }
 
 class MesaElectoral {
-    constructor(id,localidad,numero) {
+    constructor(id, localidad, numero, cp) {
         this.id = id;
         this.localidad = localidad;
         this.numero = numero;
+        this.cp = cp;
+        this.censo = [];
     }
 }

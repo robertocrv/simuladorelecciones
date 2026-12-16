@@ -85,5 +85,6 @@ class MesaElectoral{
         this.numero=numero;
         this.cp=cp;
         this.censo=[];
+        this.resultados= new Map(); //clave --> siglas, valor = votos
     }
 }

@@ -10,19 +10,16 @@ class Persona {
         this.dni = dni;
         this.cp = cp;
 
+        this.mesaAsignada=false;
     }
 
     esMayorDeEdad(){
-        // "31/01/1983"
-
-        if ( this.dameAnios() >= 18){
-            return true;
-        }else{
-            return false;
-        }
+        
+        if(this.dameAnios()>=18) return true;
+        else return false;
     }
     esMenordeEdad(){
-            return this.dameAnios() < 18;
+            return (this.dameAnios()<18);
             
     }
     dameAnios(){
@@ -100,12 +97,14 @@ class Candidato{
 }
 
 // mesas
-class MesaElectorales{
+class Mesa{
 
     constructor(id,localidad,numeroMesa,cp){
         this.id=id;
         this.localidad=localidad;
         this.numeroMesa=numeroMesa;
+        this.cp=cp;
+        this.censo=[];
     }
 
 }
